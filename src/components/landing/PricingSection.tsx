@@ -7,8 +7,8 @@ import {
 } from "lucide-react";
 
 /* ─── Checkout URLs ─── */
-const CHECKOUT_COMPLETO_4790 = "https://go.perfectpay.com.br/PPU38CQFSJE";
-const CHECKOUT_BASICO_2990 = "https://go.perfectpay.com.br/PPU38CQG0EB";
+const CHECKOUT_COMPLETO_4790 = "https://go.perfectpay.com.br/PPU38CQG0EB";
+const CHECKOUT_BASICO_2990 = "https://go.perfectpay.com.br/PPU38CQFSJE";
 const CHECKOUT_UPGRADE_3790 = "https://go.perfectpay.com.br/PPU38CQFSJH";
 
 /* ─── Benefits ─── */
