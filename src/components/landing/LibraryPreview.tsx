@@ -36,7 +36,7 @@ export function LibraryPreview() {
                 ))}
               </ul>
               <a
-                href="#oferta"
+                href="#planos"
                 className="inline-flex items-center justify-center gap-3 bg-[#FA2D62] text-white px-7 py-4 rounded-[10px] text-[13px] font-black shadow-[0_15px_32px_rgba(250,45,98,0.18)] hover:translate-y-[-2px] hover:brightness-110 transition-all duration-200"
               >
                 QUERO ACESSAR A BIBLIOTECA →

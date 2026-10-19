@@ -103,7 +103,7 @@ export function Hero() {
 
   const handleDiscoverClick = useCallback((e: React.MouseEvent) => {
     e.preventDefault();
-    const target = document.getElementById("como-funciona");
+    const target = document.getElementById("planos");
     if (target) target.scrollIntoView({ behavior: "smooth", block: "start" });
   }, []);
 
@@ -148,19 +148,18 @@ export function Hero() {
         {/* Price at top */}
         <FadeIn delay={0.2}>
           <p className="text-sm text-[#dbdbe0] mt-4">
-            <span className="text-[#85858f] line-through mr-1.5">R$47,90</span>
-            <strong className="text-2xl text-white font-black">R$29,90</strong> • vitalício
+            A partir de <strong className="text-white font-black">R$29,90</strong> • pagamento único
           </p>
         </FadeIn>
 
         {/* CTA */}
         <FadeIn delay={0.25}>
           <a
-            href="#como-funciona"
+            href="#planos"
             onClick={handleDiscoverClick}
             className="inline-flex items-center justify-center gap-3 bg-[#FA2D62] text-white px-7 py-4 rounded-[10px] text-[13px] font-black shadow-[0_15px_32px_rgba(250,45,98,0.18)] hover:translate-y-[-2px] hover:brightness-110 transition-all duration-200 mt-4"
           >
-            QUERO VER COMO FUNCIONA →
+            VER OS PLANOS →
           </a>
           <p className="text-[11px] text-[#7e7d87] mt-2.5">
             Prévia real dos formatos • Acesso no celular, tablet e computador

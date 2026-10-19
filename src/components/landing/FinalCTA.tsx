@@ -2,14 +2,11 @@
 
 import { FadeIn } from "./FadeIn";
 
-const CHECKOUT_URL = "https://go.perfectpay.com.br/PPU38CQFSJE";
-
 export function FinalCTA() {
-  const handleClick = () => {
-    if (typeof window.trackCheckout === "function") {
-      window.trackCheckout("Vitalicio", 29.9);
-    }
-    window.location.href = CHECKOUT_URL;
+  const handleClick = (e: React.MouseEvent) => {
+    e.preventDefault();
+    const target = document.getElementById("planos");
+    if (target) target.scrollIntoView({ behavior: "smooth", block: "start" });
   };
 
   return (
@@ -21,14 +18,15 @@ export function FinalCTA() {
             <span className="text-[#FA2D62]">Sem travar na ideia.</span>
           </h2>
           <p className="text-[#A7A7B1] text-sm leading-relaxed mb-5">
-            500+ prompts organizados. Um único pagamento. Acesso vitalício.
+            Do essencial ao completo. Escolha o plano que faz sentido para você.
           </p>
-          <button
+          <a
+            href="#planos"
             onClick={handleClick}
             className="inline-flex items-center justify-center gap-3 bg-[#FA2D62] text-white px-7 py-4 rounded-[10px] text-[13px] font-black shadow-[0_15px_32px_rgba(250,45,98,0.18)] hover:translate-y-[-2px] hover:brightness-110 transition-all duration-200 cta-glow"
           >
-            QUERO MEU ACESSO — R$29,90 →
-          </button>
+            VER OS PLANOS →
+          </a>
         </FadeIn>
       </div>
     </section>

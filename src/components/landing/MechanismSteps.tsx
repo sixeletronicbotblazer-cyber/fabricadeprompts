@@ -63,7 +63,7 @@ export function MechanismSteps() {
         <FadeIn delay={0.2}>
           <div className="text-center mt-7">
             <a
-              href="#por-dentro"
+              href="#planos"
               className="inline-flex items-center justify-center gap-3 bg-[#FA2D62] text-white px-7 py-4 rounded-[10px] text-[13px] font-black shadow-[0_15px_32px_rgba(250,45,98,0.18)] hover:translate-y-[-2px] hover:brightness-110 transition-all duration-200"
             >
               VER A BIBLIOTECA POR DENTRO →

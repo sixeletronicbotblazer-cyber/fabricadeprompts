@@ -13,7 +13,7 @@ export function GuaranteeSection() {
             <div>
               <h3 className="font-bold text-sm mb-1">Garantia de 7 dias</h3>
               <p className="text-xs text-[#A7A7B1] leading-relaxed">
-                Se dentro de 7 dias você sentir que a biblioteca não é para você, devolvemos seu dinheiro. Sem burocracia.
+                Se dentro de 7 dias você sentir que a biblioteca não é para você, devolvemos seu dinheiro. Sem burocracia. Aplica-se a ambos os planos.
               </p>
             </div>
           </div>
