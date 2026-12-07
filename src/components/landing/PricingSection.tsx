@@ -6,10 +6,10 @@ import {
   BookOpen, Eye, RefreshCw, Zap, Video, Shield, Smartphone, Check,
 } from "lucide-react";
 
-/* ─── Checkout URLs ─── */
-const CHECKOUT_COMPLETO_4790 = "https://go.perfectpay.com.br/PPU38CQFSJE";
-const CHECKOUT_BASICO_2990 = "https://go.perfectpay.com.br/PPU38CQG0EB";
-const CHECKOUT_UPGRADE_3790 = "https://go.perfectpay.com.br/PPU38CQFSJH";
+/* ─── Checkout URLs (Cakto) ─── */
+const CHECKOUT_COMPLETO_2990 = "https://pay.cakto.com.br/3dtfnag_968205";
+const CHECKOUT_BASICO_1790 = "https://pay.cakto.com.br/9wutx2x";
+const CHECKOUT_UPGRADE_2490 = "https://pay.cakto.com.br/guw9f5r";
 
 /* ─── Benefits ─── */
 const completoBenefits = [
@@ -77,7 +77,7 @@ function UpgradePopup({
           Antes de ficar só com o Básico...
         </h3>
         <p className="text-[#A7A7B1] text-[13px] leading-relaxed mb-4">
-          Por apenas <strong className="text-white">R$8 a mais</strong>, você pode levar a Fábrica de Prompts COMPLETA, com acesso vitalício e sem mensalidades.
+          Por apenas <strong className="text-white">R$7 a mais</strong>, você pode levar a Fábrica de Prompts COMPLETA, com acesso vitalício e sem mensalidades.
         </p>
 
         {/* Comparison */}
@@ -85,7 +85,7 @@ function UpgradePopup({
           <div className="bg-[#1a1a1e] border border-[#27272E] rounded-[12px] p-3.5 text-center">
             <p className="text-[10px] text-[#7e7d87] font-bold uppercase tracking-wider mb-1">Básico</p>
             <p className="text-xs text-[#b0b0b8]">200 prompts</p>
-            <p className="text-white font-black text-lg mt-1">R$29,90</p>
+            <p className="text-white font-black text-lg mt-1">R$17,90</p>
           </div>
           <div className="bg-[#1c1118] border border-[#6b273b] rounded-[12px] p-3.5 text-center shadow-[0_0_20px_rgba(250,45,98,0.08)]">
             <p className="text-[10px] text-[#FA2D62] font-bold uppercase tracking-wider mb-1">Upgrade Completo</p>
@@ -98,11 +98,11 @@ function UpgradePopup({
           <p className="text-[10px] text-[#7e7d87] uppercase tracking-wider font-bold mb-1">
             Seu acesso completo com condição especial
           </p>
-          <p className="text-[#85858f] text-sm line-through">R$47,90</p>
+          <p className="text-[#85858f] text-sm line-through">R$29,90</p>
           <p className="text-[clamp(42px,7vw,58px)] font-black tracking-[-0.075em] leading-[1.13] mt-1 mb-1">
-            <small className="text-[0.32em] align-middle tracking-[-0.02em]">R$</small>37,90
+            <small className="text-[0.32em] align-middle tracking-[-0.02em]">R$</small>24,90
           </p>
-          <p className="text-[#34e3b4] text-xs font-bold">Economize R$10 em relação ao valor normal do Completo</p>
+          <p className="text-[#34e3b4] text-xs font-bold">Economize R$5 em relação ao valor normal do Completo</p>
         </div>
 
         {/* Benefits */}
@@ -127,7 +127,7 @@ function UpgradePopup({
           onClick={onAccept}
           className="w-full inline-flex items-center justify-center gap-2 bg-[#FA2D62] text-white px-6 py-3.5 rounded-[10px] text-[13px] font-black shadow-[0_15px_32px_rgba(250,45,98,0.18)] hover:translate-y-[-2px] hover:brightness-110 transition-all duration-200 cta-glow"
         >
-          SIM! QUERO O COMPLETO POR R$37,90 →
+          SIM! QUERO O COMPLETO POR R$24,90 →
         </button>
         <p className="text-[11px] text-[#7e7d87] text-center mt-2">
           Uma única compra. Sem mensalidades.
@@ -138,7 +138,7 @@ function UpgradePopup({
           onClick={onDecline}
           className="w-full mt-4 text-center text-[12px] text-[#85858f] hover:text-[#b0b0b8] underline underline-offset-2 transition-colors py-2"
         >
-          Não, prefiro continuar com o Básico de R$29,90
+          Não, prefiro continuar com o Básico de R$17,90
         </button>
       </div>
     </div>
@@ -150,10 +150,10 @@ export function PricingSection() {
   const [popupOpen, setPopupOpen] = useState(false);
   const [declinedUpgrade, setDeclinedUpgrade] = useState(false);
 
-  /* Completo R$47,90 */
+  /* Completo R$29,90 */
   const handleCompleto = useCallback(() => {
-    if (typeof window.fbq === "function") fbq("track", "InitiateCheckout", { content_name: "Completo_4790", currency: "BRL", value: 47.9 });
-    window.location.href = CHECKOUT_COMPLETO_4790;
+    if (typeof window.fbq === "function") fbq("track", "InitiateCheckout", { content_name: "Completo_2990", currency: "BRL", value: 29.9 });
+    window.location.href = CHECKOUT_COMPLETO_2990;
   }, []);
 
   /* Básico — opens popup */
@@ -162,18 +162,18 @@ export function PricingSection() {
     setPopupOpen(true);
   }, []);
 
-  /* Accept upgrade R$37,90 */
+  /* Accept upgrade R$24,90 */
   const handleAcceptUpgrade = useCallback(() => {
-    if (typeof window.fbq === "function") fbq("track", "InitiateCheckout", { content_name: "Upgrade_3790", currency: "BRL", value: 37.9 });
-    window.location.href = CHECKOUT_UPGRADE_3790;
+    if (typeof window.fbq === "function") fbq("track", "InitiateCheckout", { content_name: "Upgrade_2490", currency: "BRL", value: 24.9 });
+    window.location.href = CHECKOUT_UPGRADE_2490;
   }, []);
 
   /* Decline upgrade — go to Básico checkout */
   const handleDeclineUpgrade = useCallback(() => {
     setDeclinedUpgrade(true);
     setPopupOpen(false);
-    if (typeof window.fbq === "function") fbq("track", "InitiateCheckout", { content_name: "Basico_2990", currency: "BRL", value: 29.9 });
-    window.location.href = CHECKOUT_BASICO_2990;
+    if (typeof window.fbq === "function") fbq("track", "InitiateCheckout", { content_name: "Basico_1790", currency: "BRL", value: 17.9 });
+    window.location.href = CHECKOUT_BASICO_1790;
   }, []);
 
   /* Close popup (X / Escape / backdrop) */
@@ -223,7 +223,7 @@ export function PricingSection() {
                 {/* Price */}
                 <div className="text-center mt-3">
                   <p className="text-[clamp(52px,7vw,76px)] font-black tracking-[-0.075em] leading-[1.13] mb-1.5">
-                    <small className="text-[0.32em] align-middle tracking-[-0.02em]">R$</small>47,90
+                    <small className="text-[0.32em] align-middle tracking-[-0.02em]">R$</small>29,90
                   </p>
                   <p className="text-[#afb0bb] text-xs">Pagamento único • Sem mensalidades</p>
                 </div>
@@ -268,7 +268,7 @@ export function PricingSection() {
                 {/* Price */}
                 <div className="text-center mt-3">
                   <p className="text-[clamp(40px,6vw,56px)] font-black tracking-[-0.075em] leading-[1.13] mb-1.5">
-                    <small className="text-[0.32em] align-middle tracking-[-0.02em]">R$</small>29,90
+                    <small className="text-[0.32em] align-middle tracking-[-0.02em]">R$</small>17,90
                   </p>
                   <p className="text-[#afb0bb] text-xs">Pagamento único • Acesso aos essenciais</p>
                 </div>

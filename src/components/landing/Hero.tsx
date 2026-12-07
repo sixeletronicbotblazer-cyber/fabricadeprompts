@@ -148,7 +148,7 @@ export function Hero() {
         {/* Price at top */}
         <FadeIn delay={0.2}>
           <p className="text-sm text-[#dbdbe0] mt-4">
-            A partir de <strong className="text-white font-black">R$29,90</strong> • pagamento único
+            A partir de <strong className="text-white font-black">R$17,90</strong> • pagamento único
           </p>
         </FadeIn>
 
