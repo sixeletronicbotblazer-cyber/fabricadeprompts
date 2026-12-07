@@ -115,22 +115,24 @@ export function Hero() {
         {/* Eyebrow */}
         <FadeIn>
           <span className="inline-flex items-center border border-[#3c1c27] bg-[#160e12] text-[#FA2D62] text-[10px] font-black tracking-[0.15em] uppercase px-3.5 py-2 rounded-[40px]">
-            A biblioteca para seus próximos vídeos
+            Prompts para TikTok Shop &amp; Shopee
           </span>
         </FadeIn>
 
         {/* Headline */}
         <FadeIn delay={0.08}>
-          <h1 className="font-[family-name:var(--font-space-grotesk)] text-[clamp(39px,5vw,67px)] leading-[1.05] tracking-[-0.055em] font-bold mt-5 mb-3.5 text-white">
-            Seu próximo vídeo <span className="text-[#FA2D62]">não precisa começar do zero.</span>
+          <h1 className="font-[family-name:var(--font-space-grotesk)] text-[clamp(30px,4.6vw,58px)] leading-[1.08] tracking-[-0.045em] font-bold mt-5 mb-3.5 text-white">
+            <span className="block">Quer vender no TikTok Shop ou na Shopee?</span>{" "}
+            <span className="block text-[#FA2D62] [text-shadow:0_0_42px_rgba(250,45,98,0.28)]">
+              Tenha prompts prontos para criar vídeos de produtos com IA.
+            </span>
           </h1>
         </FadeIn>
 
         {/* Subheadline */}
         <FadeIn delay={0.15}>
-          <p className="max-w-[660px] mx-auto text-base text-[#b2b2bb] leading-[1.56] mb-4">
-            Veja o formato, copie o prompt e adapte ao seu produto.{" "}
-            <strong className="text-white">Uma biblioteca com mais de 500 prompts</strong> para criar vídeos com IA sem ficar travado na ideia.
+          <p className="max-w-[660px] mx-auto text-base sm:text-lg text-[#b2b2bb] leading-[1.56] mb-4">
+            Acesse <strong className="text-white">mais de 500 prompts prontos</strong>, com referências de vídeos realistas, para escolher, copiar e adaptar aos seus produtos. Comece a criar sem perder horas tentando acertar cada comando.
           </p>
         </FadeIn>
 
