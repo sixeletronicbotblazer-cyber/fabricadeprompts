@@ -6,10 +6,10 @@ import {
   BookOpen, Eye, RefreshCw, Zap, Video, Shield, Smartphone, Check,
 } from "lucide-react";
 
-/* ─── Checkout URLs (Cakto) ─── */
-const CHECKOUT_COMPLETO_2990 = "https://pay.cakto.com.br/3dtfnag_968205";
-const CHECKOUT_BASICO_1790 = "https://pay.cakto.com.br/9wutx2x";
-const CHECKOUT_UPGRADE_2490 = "https://pay.cakto.com.br/guw9f5r";
+/* ─── Checkout URLs (Perfect Pay) ─── */
+const CHECKOUT_COMPLETO_2990 = "https://checkout.perfectpay.com.br/pay/PPU38CQFSJG";
+const CHECKOUT_BASICO_1790 = "https://go.perfectpay.com.br/PPU38CQFSJE";
+const CHECKOUT_UPGRADE_2490 = "https://checkout.perfectpay.com.br/pay/PPU38CQFSJH";
 
 /* ─── Benefits ─── */
 const completoBenefits = [
